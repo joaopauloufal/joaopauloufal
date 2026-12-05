@@ -37,8 +37,9 @@
 ![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=3498db)
 ![](https://img.shields.io/badge/Tools-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=3498db)
 ![](https://img.shields.io/badge/Tools-Kotlin-informational?style=flat&logo=typescript&logoColor=white&color=3498db)
-![](https://img.shields.io/badge/Tools-C-informational?style=flat&logo=typescript&logoColor=white&color=3498db)
-![](https://img.shields.io/badge/Tools-Java-informational?style=flat&logo=typescript&logoColor=white&color=3498db)
+![](https://img.shields.io/badge/Tools-C-informational?style=flat&logo=c&logoColor=white&color=3498db)
+![](https://img.shields.io/badge/Tools-Java-informational?style=flat&logo=java&logoColor=white&color=3498db)
+![](https://img.shields.io/badge/Tools-C++-informational?style=flat&logo=java&logoColor=white&color=3498db)
 
 <!--
 **joaopauloufal/joaopauloufal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
